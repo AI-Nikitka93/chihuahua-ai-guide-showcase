@@ -6,7 +6,7 @@ Portfolio showcase for an AI-assisted Chihuahua care portal built with Codex/GPT
 
 This repository is intentionally a presentation surface. The operational product repository, automation workflows, provider keys, production configuration, and application source code are not published here.
 
-![Chihuahua AI Guide product preview](docs/assets/screenshots/hero-preview.png)
+![Chihuahua AI Guide product preview](docs/assets/screenshots/hero-current-2026-05-07.png)
 
 ## What It Is
 
@@ -41,11 +41,11 @@ The screenshots are intentionally compact in this showcase. The live site is the
 
 | Home EN | Home RU |
 | --- | --- |
-| ![English home card](docs/assets/screenshots/card-home-en.png) | ![Russian home card](docs/assets/screenshots/card-home-ru.png) |
+| ![English home card](docs/assets/screenshots/card-home-en-current.png) | ![Russian home card](docs/assets/screenshots/card-home-ru-current.png) |
 
 | Blog | Ask AI |
 | --- | --- |
-| ![Blog index card](docs/assets/screenshots/card-blog-en.png) | ![Ask AI card](docs/assets/screenshots/card-ask-ai-ru.png) |
+| ![Blog index card](docs/assets/screenshots/card-blog-en-current.png) | ![Ask AI card](docs/assets/screenshots/card-ask-ai-ru-current.png) |
 
 ## Technical Shape
 

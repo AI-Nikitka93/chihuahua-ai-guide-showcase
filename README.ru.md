@@ -6,7 +6,7 @@ Portfolio showcase для AI-assisted портала о чихуахуа, соб
 
 Этот репозиторий специально сделан как витрина для работодателя. Рабочий product repo, automation workflows, provider keys, production config и исходный код приложения здесь не публикуются.
 
-![Chihuahua AI Guide product preview](docs/assets/screenshots/hero-preview.png)
+![Chihuahua AI Guide product preview](docs/assets/screenshots/hero-current-2026-05-07.png)
 
 ## Что Это
 
@@ -41,11 +41,11 @@ Chihuahua AI Guide — bilingual продукт для владельцев чи
 
 | Home EN | Home RU |
 | --- | --- |
-| ![English home card](docs/assets/screenshots/card-home-en.png) | ![Russian home card](docs/assets/screenshots/card-home-ru.png) |
+| ![English home card](docs/assets/screenshots/card-home-en-current.png) | ![Russian home card](docs/assets/screenshots/card-home-ru-current.png) |
 
 | Blog | Ask AI |
 | --- | --- |
-| ![Blog index card](docs/assets/screenshots/card-blog-en.png) | ![Ask AI card](docs/assets/screenshots/card-ask-ai-ru.png) |
+| ![Blog index card](docs/assets/screenshots/card-blog-en-current.png) | ![Ask AI card](docs/assets/screenshots/card-ask-ai-ru-current.png) |
 
 ## Техническая Форма
 
