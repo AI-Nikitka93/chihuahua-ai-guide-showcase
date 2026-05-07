@@ -43,9 +43,9 @@ Chihuahua AI Guide — bilingual продукт для владельцев чи
 | --- | --- |
 | ![English home card](docs/assets/screenshots/card-home-en.png) | ![Russian home card](docs/assets/screenshots/card-home-ru.png) |
 
-| Blog | Article |
+| Blog | Ask AI |
 | --- | --- |
-| ![Blog index card](docs/assets/screenshots/card-blog-en.png) | ![Article page card](docs/assets/screenshots/card-post-en.png) |
+| ![Blog index card](docs/assets/screenshots/card-blog-en.png) | ![Ask AI card](docs/assets/screenshots/card-ask-ai-ru.png) |
 
 ## Техническая Форма
 
