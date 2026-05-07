@@ -41,11 +41,11 @@ The screenshots are intentionally compact in this showcase. The live site is the
 
 | Home EN | Home RU |
 | --- | --- |
-| ![English home thumbnail](docs/assets/screenshots/thumb-home-en.png) | ![Russian home thumbnail](docs/assets/screenshots/thumb-home-ru.png) |
+| ![English home card](docs/assets/screenshots/card-home-en.png) | ![Russian home card](docs/assets/screenshots/card-home-ru.png) |
 
 | Blog | Article |
 | --- | --- |
-| ![Blog index thumbnail](docs/assets/screenshots/thumb-blog-en.png) | ![Article page thumbnail](docs/assets/screenshots/thumb-post-en.png) |
+| ![Blog index card](docs/assets/screenshots/card-blog-en.png) | ![Article page card](docs/assets/screenshots/card-post-en.png) |
 
 ## Technical Shape
 
@@ -63,20 +63,9 @@ The private operational implementation uses:
 
 ## Architecture
 
-```mermaid
-flowchart TD
-  Owner["Chihuahua owner"] --> Public["Bilingual public site"]
-  Public --> Guides["Guides and scenarios"]
-  Public --> Assistant["AI assistant"]
-  Assistant --> Companion["Companion mode"]
-  Assistant --> VetGuard["Vet Guard triage"]
-  Owner --> Account["Pet account"]
-  Account --> Memory["Pet profile, journal, reminders, vet handoff"]
-  Operator["Operator review"] --> Blog["AI blog drafts and quality gates"]
-  Blog --> Public
-  Safety["Medical and privacy boundaries"] --> Assistant
-  Safety --> Account
-```
+The product is built as a hybrid system: public content and scenarios, AI assistant routes, a personal pet-memory layer, and operator review for quality, privacy, and post-launch learning.
+
+Read the compact technical map in [docs/ARCHITECTURE_OVERVIEW.md](docs/ARCHITECTURE_OVERVIEW.md).
 
 ## What I Built With AI Assistance
 

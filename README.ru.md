@@ -41,11 +41,11 @@ Chihuahua AI Guide — bilingual продукт для владельцев чи
 
 | Home EN | Home RU |
 | --- | --- |
-| ![English home thumbnail](docs/assets/screenshots/thumb-home-en.png) | ![Russian home thumbnail](docs/assets/screenshots/thumb-home-ru.png) |
+| ![English home card](docs/assets/screenshots/card-home-en.png) | ![Russian home card](docs/assets/screenshots/card-home-ru.png) |
 
 | Blog | Article |
 | --- | --- |
-| ![Blog index thumbnail](docs/assets/screenshots/thumb-blog-en.png) | ![Article page thumbnail](docs/assets/screenshots/thumb-post-en.png) |
+| ![Blog index card](docs/assets/screenshots/card-blog-en.png) | ![Article page card](docs/assets/screenshots/card-post-en.png) |
 
 ## Техническая Форма
 
@@ -63,20 +63,9 @@ Private operational implementation использует:
 
 ## Architecture
 
-```mermaid
-flowchart TD
-  Owner["Chihuahua owner"] --> Public["Bilingual public site"]
-  Public --> Guides["Guides and scenarios"]
-  Public --> Assistant["AI assistant"]
-  Assistant --> Companion["Companion mode"]
-  Assistant --> VetGuard["Vet Guard triage"]
-  Owner --> Account["Pet account"]
-  Account --> Memory["Pet profile, journal, reminders, vet handoff"]
-  Operator["Operator review"] --> Blog["AI blog drafts and quality gates"]
-  Blog --> Public
-  Safety["Medical and privacy boundaries"] --> Assistant
-  Safety --> Account
-```
+Product shape: public content and scenarios, AI assistant routes, personal pet memory, and operator review for quality, privacy, and post-launch learning.
+
+Короткая техническая карта: [docs/ARCHITECTURE_OVERVIEW.md](docs/ARCHITECTURE_OVERVIEW.md).
 
 ## Что Здесь Важно Для Работодателя
 
