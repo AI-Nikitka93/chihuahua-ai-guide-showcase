@@ -8,3 +8,5 @@ dist/
 tmp/
 .vercel/
 .github/workflows/
+.playwright-cli/
+github-showcase-*.png

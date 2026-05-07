@@ -6,7 +6,7 @@ Portfolio showcase для AI-assisted портала о чихуахуа, соб
 
 Этот репозиторий специально сделан как витрина для работодателя. Рабочий product repo, automation workflows, provider keys, production config и исходный код приложения здесь не публикуются.
 
-![Главная Chihuahua AI Guide](docs/assets/screenshots/home-ru.png)
+![Chihuahua AI Guide product preview](docs/assets/screenshots/hero-preview.png)
 
 ## Что Это
 
@@ -35,23 +35,17 @@ Chihuahua AI Guide — bilingual продукт для владельцев чи
 - **AI blog workflow** с draft generation, quality gates, source packs и editorial review.
 - **Operator layer** для промптов, черновиков, метрик, incident templates, privacy requests и post-launch review.
 
-## Скриншоты
+## Product Surfaces
 
-### Главная EN
+Скриншоты в showcase намеренно компактные. Главная точка review — live site.
 
-![English home](docs/assets/screenshots/home-en.png)
+| Home EN | Home RU |
+| --- | --- |
+| ![English home thumbnail](docs/assets/screenshots/thumb-home-en.png) | ![Russian home thumbnail](docs/assets/screenshots/thumb-home-ru.png) |
 
-### Главная RU
-
-![Russian home](docs/assets/screenshots/home-ru.png)
-
-### Blog Surface
-
-![Blog index](docs/assets/screenshots/blog-en.png)
-
-### Article Surface
-
-![Article page](docs/assets/screenshots/post-en.png)
+| Blog | Article |
+| --- | --- |
+| ![Blog index thumbnail](docs/assets/screenshots/thumb-blog-en.png) | ![Article page thumbnail](docs/assets/screenshots/thumb-post-en.png) |
 
 ## Техническая Форма
 

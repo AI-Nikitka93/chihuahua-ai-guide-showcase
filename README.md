@@ -6,7 +6,7 @@ Portfolio showcase for an AI-assisted Chihuahua care portal built with Codex/GPT
 
 This repository is intentionally a presentation surface. The operational product repository, automation workflows, provider keys, production configuration, and application source code are not published here.
 
-![Chihuahua AI Guide home screen](docs/assets/screenshots/home-en.png)
+![Chihuahua AI Guide product preview](docs/assets/screenshots/hero-preview.png)
 
 ## What It Is
 
@@ -35,23 +35,17 @@ This product turns that into a focused UX:
 - **AI blog workflow** with draft generation, quality gates, source packs, and editorial review.
 - **Operator layer** for prompts, drafts, metrics, incident templates, privacy requests, and post-launch review.
 
-## Screenshots
+## Product Surfaces
 
-### English Home
+The screenshots are intentionally compact in this showcase. The live site is the primary review surface.
 
-![English home](docs/assets/screenshots/home-en.png)
+| Home EN | Home RU |
+| --- | --- |
+| ![English home thumbnail](docs/assets/screenshots/thumb-home-en.png) | ![Russian home thumbnail](docs/assets/screenshots/thumb-home-ru.png) |
 
-### Russian Home
-
-![Russian home](docs/assets/screenshots/home-ru.png)
-
-### Editorial Surface
-
-![Blog index](docs/assets/screenshots/blog-en.png)
-
-### Article Surface
-
-![Article page](docs/assets/screenshots/post-en.png)
+| Blog | Article |
+| --- | --- |
+| ![Blog index thumbnail](docs/assets/screenshots/thumb-blog-en.png) | ![Article page thumbnail](docs/assets/screenshots/thumb-post-en.png) |
 
 ## Technical Shape
 
