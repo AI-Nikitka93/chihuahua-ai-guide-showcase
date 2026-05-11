@@ -10,11 +10,11 @@ This repository is intentionally a presentation surface. The operational product
 
 ## Demo Video
 
-[![English demo video contact sheet](docs/videos/chihuahua-ai-guide-demo-en-final-v1-contact-sheet.png)](docs/videos/chihuahua-ai-guide-demo-en-final-v1.mp4)
+[![English demo video contact sheet](docs/videos/chihuahua-ai-guide-demo-en-final-v1-contact-sheet.png)](https://ai-nikitka93.github.io/chihuahua-ai-guide-showcase/watch-en.html)
 
-Click the preview to play the English MP4 on GitHub. The video is an owner-facing walkthrough of the live product, free starter tools, personal pet context, AI guidance boundaries, trust copy, and account flow.
+Click the preview to open the English video player. The video is an owner-facing walkthrough of the live product, free starter tools, personal pet context, AI guidance boundaries, trust copy, and account flow.
 
-Video files: [MP4](docs/videos/chihuahua-ai-guide-demo-en-final-v1.mp4) · [WebM](docs/videos/chihuahua-ai-guide-demo-en-final-v1.webm) · [captions](docs/videos/chihuahua-ai-guide-demo-en-final-v1-captions.srt) · [script](docs/videos/chihuahua-ai-guide-demo-en-final-v1-script.md)
+Watch: [GitHub Pages player](https://ai-nikitka93.github.io/chihuahua-ai-guide-showcase/watch-en.html) · [MP4 file](docs/videos/chihuahua-ai-guide-demo-en-final-v1.mp4) · [WebM](docs/videos/chihuahua-ai-guide-demo-en-final-v1.webm) · [captions](docs/videos/chihuahua-ai-guide-demo-en-final-v1-captions.srt) · [script](docs/videos/chihuahua-ai-guide-demo-en-final-v1-script.md)
 
 ## What It Is
 

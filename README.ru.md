@@ -10,11 +10,11 @@
 
 ## Демо-Видео
 
-[![Контакт-лист русского демо-видео](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-contact-sheet.png)](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.mp4)
+[![Контакт-лист русского демо-видео](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-contact-sheet.png)](https://ai-nikitka93.github.io/chihuahua-ai-guide-showcase/watch-ru.html)
 
-Нажми на превью, чтобы запустить русский MP4 прямо в GitHub. Видео показывает сайт глазами владельца чихуахуа: live-продукт, бесплатные стартовые инструменты, личный контекст питомца, границы AI-помощника, доверительные блоки и кабинет.
+Нажми на превью, чтобы открыть русский видеоплеер. Видео показывает сайт глазами владельца чихуахуа: live-продукт, бесплатные стартовые инструменты, личный контекст питомца, границы AI-помощника, доверительные блоки и кабинет.
 
-Файлы видео: [MP4](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.mp4) · [WebM](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.webm) · [субтитры](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-captions.srt) · [сценарий](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-script.md)
+Смотреть: [GitHub Pages плеер](https://ai-nikitka93.github.io/chihuahua-ai-guide-showcase/watch-ru.html) · [MP4-файл](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.mp4) · [WebM](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.webm) · [субтитры](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-captions.srt) · [сценарий](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-script.md)
 
 ## Что Это
 
