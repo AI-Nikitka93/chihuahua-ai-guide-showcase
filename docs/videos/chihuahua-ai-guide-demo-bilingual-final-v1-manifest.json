@@ -1,0 +1,52 @@
+{
+  "status": "VIDEO_READY_BILINGUAL_FINAL_STORYBOARD",
+  "reason": "Both RU and EN final packages use the revised owner-worry-first storyboard.",
+  "packages": [
+    {
+      "lang": "ru",
+      "slug": "chihuahua-ai-guide-demo-ru-final-v1",
+      "duration": 97.233333,
+      "files": {
+        "mp4": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1.mp4",
+        "webm": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1.webm",
+        "contactSheet": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-contact-sheet.png",
+        "captions": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-captions.srt",
+        "voiceover": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-voiceover.wav",
+        "keyframes": [
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-01.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-02.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-03.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-04.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-05.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-06.png"
+        ],
+        "editedVideo": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\raw-v1\\final-v1-post\\ru\\chihuahua-ai-guide-demo-ru-final-v1-edited-video.mp4",
+        "script": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-script.md",
+        "manifest": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-manifest.json"
+      }
+    },
+    {
+      "lang": "en",
+      "slug": "chihuahua-ai-guide-demo-en-final-v1",
+      "duration": 92.733333,
+      "files": {
+        "mp4": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1.mp4",
+        "webm": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1.webm",
+        "contactSheet": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-contact-sheet.png",
+        "captions": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-captions.srt",
+        "voiceover": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-voiceover.wav",
+        "keyframes": [
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-keyframe-01.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-keyframe-02.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-keyframe-03.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-keyframe-04.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-keyframe-05.png",
+          "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-keyframe-06.png"
+        ],
+        "editedVideo": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\raw-v1\\final-v1-post\\en\\chihuahua-ai-guide-demo-en-final-v1-edited-video.mp4",
+        "script": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-script.md",
+        "manifest": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-en-final-v1-manifest.json"
+      }
+    }
+  ]
+}

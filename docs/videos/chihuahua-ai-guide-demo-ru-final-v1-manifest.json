@@ -1,0 +1,224 @@
+{
+  "slug": "chihuahua-ai-guide-demo-ru-final-v1",
+  "language": "ru",
+  "status": "VIDEO_READY_FINAL_STORYBOARD",
+  "targetAudience": [
+    "owners",
+    "GitHub visitors",
+    "portfolio viewers"
+  ],
+  "presentationFormat": "SLIDE_PLUS_DEMO / CINEMATIC_PORTFOLIO",
+  "storyDecision": "Open with the owner's worrying moment, show product value before portfolio proof, and keep technical implementation screens out of the public demo.",
+  "voiceover": {
+    "engine": "OmniVoice",
+    "voice": "ru-polina-sap-narrator",
+    "copiedReference": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\raw-v1\\voice-refs\\chihuahua-ai-guide\\ru-polina-sap-narrator.wav",
+    "reason": "Local cloned Russian presentation voice from the curated voice library; script avoids the problematic spoken breed-name word.",
+    "ttsSafe": true
+  },
+  "explicitExclusions": [
+    "internal project pages",
+    "terminal",
+    "development dashboards",
+    "implementation screenshots"
+  ],
+  "files": {
+    "mp4": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1.mp4",
+    "webm": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1.webm",
+    "contactSheet": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-contact-sheet.png",
+    "captions": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-captions.srt",
+    "voiceover": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-voiceover.wav",
+    "keyframes": [
+      "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-01.png",
+      "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-02.png",
+      "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-03.png",
+      "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-04.png",
+      "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-05.png",
+      "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-keyframe-06.png"
+    ],
+    "editedVideo": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\raw-v1\\final-v1-post\\ru\\chihuahua-ai-guide-demo-ru-final-v1-edited-video.mp4",
+    "script": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-script.md",
+    "manifest": "M:\\Projects\\sites\\chihuahua-ai-guide\\docs\\videos\\chihuahua-ai-guide-demo-ru-final-v1-manifest.json"
+  },
+  "durations": {
+    "mp4": 97.233333,
+    "webm": 97.233,
+    "voiceover": 97.05
+  },
+  "hashes": {
+    "mp4": "5fdd7aebe6ba3f8994ef6450cfd364c2b9ca71718c90a51984155f0ede77e45e",
+    "webm": "50f7f3342557faad3df2a567312e8a1136aec5482fc06633da12875b7410055a",
+    "contactSheet": "9393047e9fe15feb4cac93ca5d9ca48ff58b7d0ea7ec7a9ec16d2079c229a2a2",
+    "voiceover": "5466a638a6454f1a5142094728320fa4a570fa32ffaf49b351cd2de3a0470821"
+  },
+  "timeline": [
+    {
+      "id": "hook-slide",
+      "start": 0,
+      "end": 7.033,
+      "caption": "Начинаем не с технологий, а с тревоги владельца.",
+      "narration": "Сайт переводит тревогу владельца в понятный первый шаг.",
+      "sourceStart": 0,
+      "sourceEnd": 7.033
+    },
+    {
+      "id": "home",
+      "start": 7.033,
+      "end": 18.875,
+      "caption": "Главная сразу разводит быт и тревожные симптомы.",
+      "narration": "Первый экран разделяет повседневное поведение и ситуации, где лучше проверить срочность.",
+      "sourceStart": 7.158,
+      "sourceEnd": 19
+    },
+    {
+      "id": "vet-entry",
+      "start": 18.875,
+      "end": 28.299999999999997,
+      "caption": "Vet Guard сортирует срочность без диагноза.",
+      "narration": "Vet Guard работает как фильтр риска: без паники, без обещаний диагноза.",
+      "sourceStart": 36.838,
+      "sourceEnd": 46.263
+    },
+    {
+      "id": "ai-answer",
+      "start": 28.299999999999997,
+      "end": 43.915,
+      "caption": "Проверяем реальный вопрос: дрожь и отказ от еды.",
+      "narration": "В ответе важны признаки, наблюдение и понятный маршрут, а не уверенный тон ради уверенности.",
+      "sourceStart": 46.385,
+      "sourceEnd": 62
+    },
+    {
+      "id": "guides",
+      "start": 43.915,
+      "end": 53.272,
+      "caption": "Сценарии помогают до того, как вопрос станет острым.",
+      "narration": "Библиотека закрывает частые ситуации: лай, питание, щенок и ежедневный уход.",
+      "sourceStart": 68.171,
+      "sourceEnd": 77.528
+    },
+    {
+      "id": "account",
+      "start": 53.272,
+      "end": 62.891,
+      "caption": "Кабинет хранит контекст питомца.",
+      "narration": "Кабинет превращает разовые вопросы в историю: профиль, эпизоды и заметки.",
+      "sourceStart": 77.625,
+      "sourceEnd": 87.244
+    },
+    {
+      "id": "trust",
+      "start": 62.891,
+      "end": 72.695,
+      "caption": "Граница доверия вынесена в отдельную страницу.",
+      "narration": "Страница доверия честно говорит: это ориентир, а не замена врачу.",
+      "sourceStart": 87.374,
+      "sourceEnd": 97.178
+    },
+    {
+      "id": "about",
+      "start": 72.695,
+      "end": 81.02,
+      "caption": "О проекте написано человеческим языком.",
+      "narration": "Смысл проекта простой: меньше паники, больше контекста и спокойнее решение.",
+      "sourceStart": 97.268,
+      "sourceEnd": 105.593
+    },
+    {
+      "id": "portfolio-slide",
+      "start": 81.02,
+      "end": 89.536,
+      "caption": "Показываем проект как цельный продукт.",
+      "narration": "Финальный слайд показывает цельный продукт: интерфейс, контент, кабинет и ограничения.",
+      "sourceStart": 105.701,
+      "sourceEnd": 114.217
+    },
+    {
+      "id": "close-slide",
+      "start": 89.536,
+      "end": 97.05000000000001,
+      "caption": "Закрываем ролик как public product, а не техотчёт.",
+      "narration": "Финал: соло-проект на вайб-кодинге и бесплатных стартовых инструментах.",
+      "sourceStart": 114.291,
+      "sourceEnd": 121.805
+    }
+  ],
+  "segmentResults": [
+    {
+      "id": "hook-slide",
+      "segmentDuration": 7.033,
+      "generatedDuration": 5.48,
+      "clippedRisk": false,
+      "narration": "Сайт переводит тревогу владельца в понятный первый шаг."
+    },
+    {
+      "id": "home",
+      "segmentDuration": 11.841999999999999,
+      "generatedDuration": 8.72,
+      "clippedRisk": false,
+      "narration": "Первый экран разделяет повседневное поведение и ситуации, где лучше проверить срочность."
+    },
+    {
+      "id": "vet-entry",
+      "segmentDuration": 9.424999999999997,
+      "generatedDuration": 6.84,
+      "clippedRisk": false,
+      "narration": "Vet Guard работает как фильтр риска: без паники, без обещаний диагноза."
+    },
+    {
+      "id": "ai-answer",
+      "segmentDuration": 15.615000000000002,
+      "generatedDuration": 8.84,
+      "clippedRisk": false,
+      "narration": "В ответе важны признаки, наблюдение и понятный маршрут, а не уверенный тон ради уверенности."
+    },
+    {
+      "id": "guides",
+      "segmentDuration": 9.357,
+      "generatedDuration": 7.4,
+      "clippedRisk": false,
+      "narration": "Библиотека закрывает частые ситуации: лай, питание, щенок и ежедневный уход."
+    },
+    {
+      "id": "account",
+      "segmentDuration": 9.619,
+      "generatedDuration": 7.12,
+      "clippedRisk": false,
+      "narration": "Кабинет превращает разовые вопросы в историю: профиль, эпизоды и заметки."
+    },
+    {
+      "id": "trust",
+      "segmentDuration": 9.804000000000002,
+      "generatedDuration": 6.28,
+      "clippedRisk": false,
+      "narration": "Страница доверия честно говорит: это ориентир, а не замена врачу."
+    },
+    {
+      "id": "about",
+      "segmentDuration": 8.325000000000003,
+      "generatedDuration": 7.36,
+      "clippedRisk": false,
+      "narration": "Смысл проекта простой: меньше паники, больше контекста и спокойнее решение."
+    },
+    {
+      "id": "portfolio-slide",
+      "segmentDuration": 8.516000000000005,
+      "generatedDuration": 8.48,
+      "clippedRisk": false,
+      "narration": "Финальный слайд показывает цельный продукт: интерфейс, контент, кабинет и ограничения."
+    },
+    {
+      "id": "close-slide",
+      "segmentDuration": 7.51400000000001,
+      "generatedDuration": 7.04,
+      "clippedRisk": false,
+      "narration": "Финал: соло-проект на вайб-кодинге и бесплатных стартовых инструментах."
+    }
+  ],
+  "verification": [
+    "Voiceover generated from final storyboard, not from the older public-v7 script.",
+    "All scenes are public owner-facing or portfolio-facing; no internal technical pages are used.",
+    "Audio segments are padded to scene duration instead of changing speech speed.",
+    "Final video is cut from factual scene intervals so raw recording gaps do not create timeline drift."
+  ]
+}

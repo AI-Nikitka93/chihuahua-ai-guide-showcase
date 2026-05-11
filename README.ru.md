@@ -2,11 +2,19 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
-Portfolio showcase для AI-assisted портала о чихуахуа, собранного с Codex/GPT workflows.
+Публичная витрина AI-портала о чихуахуа, собранного при помощи Codex/GPT.
 
-Этот репозиторий специально сделан как витрина для работодателя. Рабочий product repo, automation workflows, provider keys, production config и исходный код приложения здесь не публикуются.
+Этот репозиторий специально сделан как витрина для работодателей, пользователей и ревьюеров. Рабочий product repo, automation workflows, provider keys, production config и исходный код приложения здесь не публикуются.
 
 ![Chihuahua AI Guide product preview](docs/assets/screenshots/hero-current-2026-05-07.png)
+
+## Демо-Видео
+
+[![Контакт-лист русского демо-видео](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-contact-sheet.png)](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.mp4)
+
+Нажми на превью, чтобы запустить русский MP4 прямо в GitHub. Видео показывает сайт глазами владельца чихуахуа: live-продукт, бесплатные стартовые инструменты, личный контекст питомца, границы AI-помощника, доверительные блоки и кабинет.
+
+Файлы видео: [MP4](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.mp4) · [WebM](docs/videos/chihuahua-ai-guide-demo-ru-final-v1.webm) · [субтитры](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-captions.srt) · [сценарий](docs/videos/chihuahua-ai-guide-demo-ru-final-v1-script.md)
 
 ## Что Это
 
