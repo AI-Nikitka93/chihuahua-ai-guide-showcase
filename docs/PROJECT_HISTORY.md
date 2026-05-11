@@ -7,5 +7,5 @@
 ### 2026-05-12 00:05:34 +03:00 — GitHub Pages video player pages
 - Changed: Added public GitHub Pages video player pages because GitHub README links to MP4 blobs did not open a reliable player. Updated EN/RU README previews to open the player pages while keeping direct MP4/WebM fallback links. Added WebVTT caption copies for the HTML video tracks.
 - Files: README.md; README.ru.md; docs/index.html; docs/watch-en.html; docs/watch-ru.html; docs/videos/chihuahua-ai-guide-demo-en-final-v1-captions.vtt; docs/videos/chihuahua-ai-guide-demo-ru-final-v1-captions.vtt; docs/PROJECT_HISTORY.md.
-- Verification: pending.
-- Status: PARTIAL.
+- Verification: README and player relative-link check -> PASS; WebVTT captions contain `WEBVTT` headers and valid cue timestamps; GitHub Pages enabled from `main` `/docs`; Pages build `994387828` -> built; HTTP HEAD returned `200 text/html` for `/`, `/watch-en.html`, `/watch-ru.html` and `200 video/mp4` for both EN/RU MP4 files.
+- Status: DONE.
